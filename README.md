@@ -1,16 +1,18 @@
-## Hi there 👋
+## Introductions
+I’m L0j1c - a Junior SQL Developer and Support Analyst. 
 
-<!--
-**l0j1c/l0j1c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m currently working to sharpen my skills in SQL, troubleshooting, and data-driven problem solving.
 
-Here are some ideas to get you started:
+I’m also exploring building applications as a hobby and potential side job, with a strong interest in security, data management, development, networking, and design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Thanks for stopping by!
+
+## 3C
+### Certification
+1.
+
+### Currently Working On
+1. 
+
+### Contributions
+1. 
